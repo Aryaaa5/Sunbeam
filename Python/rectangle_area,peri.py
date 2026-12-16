@@ -1,0 +1,6 @@
+length=input("Enter the length: ")
+width=input("Enter the width: ")
+area=(int(length)*int(width))
+print("The area of rectangle is: ",area)
+perimeter=2*(int(length)+int(width))
+print("The perimeter of rectangle is: ",perimeter)
