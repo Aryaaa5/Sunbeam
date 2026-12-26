@@ -1,0 +1,8 @@
+def addition():
+    list1 = [10, 20, 30, 40]
+    list2 = [1, 2, 3, 4]
+    result = list(map(lambda a, b: a + b, list1, list2))
+    print("List 1:", list1)
+    print("List 2:", list2)
+    print("Sum:", result)
+addition()
